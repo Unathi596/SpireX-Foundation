@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Registration Form</h1>
+    </header>
+
+    <hr />
+
+    <main>
+      <form class="form">
+        <fieldset class="fieldset">
+          <!-- Name -->
+          <label for="name">Name: </label>
+          <input
+            id="name"
+            type="text"
+            placeholder="e.g: Unathi Mashaba"
+            required
+          />
+
+          <br /><br />
+
+          <!-- Email-->
+          <label for="email">Email Address: </label>
+          <input
+            id="email"
+            type="email"
+            placeholder="example@gmail.com"
+            required
+          />
+
+          <br /><br />
+
+          <!-- Phone Number -->
+          <label for="number">Phone number: </label>
+          <input id="number" type="number" placeholder="0783049502" required />
+
+          <br /><br />
+
+          <!-- Password-->
+          <label for="password">Password: </label>
+          <input id="password" type="password" required />
+
+          <br /><br />
+
+          <!-- Gender -->
+          <label for="gender">Gender: </label>
+
+          <!-- Male -->
+          <input id="male" type="radio" name="gender" />
+          <label for="male">Male </label>
+
+          <!-- Female -->
+          <input for="female" type="radio" name="gender" />
+          <label for="female">Female </label>
+
+          <br /><br />
+
+          <!-- Submit button-->
+          <button id="button">Submit</button>
+        </fieldset>
+      </form>
+    </main>
+  </body>
+</html>

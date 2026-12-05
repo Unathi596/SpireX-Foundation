@@ -1,0 +1,28 @@
+body {
+  background-color: skyblue;
+}
+
+h1 {
+  text-align: center;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.form {
+  text-align: left;
+}
+
+.fieldset {
+  width: 290px;
+  padding: auto;
+  margin: 100px auto 100px auto;
+  background-color: white;
+  border-color: skyblue;
+  border-width: 3px;
+  border-radius: 10px;
+  font-family: Poppins, sans-serif;
+}
+
+#button {
+  display: block;
+  margin: auto;
+}
