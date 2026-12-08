@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <main class="webpage">
+      <form class="student-form">
+        <h2>Student Registration Form</h2>
+        <section id="student-info">
+          <!-- Student Name-->
+          <label for="student-name">Name: </label>
+          <input
+            id="student-name"
+            name="student-name"
+            type="text"
+            placeholder="Unathi Mashaba"
+            required
+          />
+
+          <br /><br />
+
+          <!--Student Email -->
+          <label for="student-email">Email Address: </label>
+          <input
+            id="student-email"
+            name="student-email"
+            type="email"
+            placeholder="spirexfoundation@gmail.com"
+            required
+          />
+
+          <br /><br />
+
+          <!-- Student Age-->
+          <label for="student-age">Age: </label>
+          <input
+            id="student-age"
+            name="student-age"
+            type="number"
+            placeholder="5"
+            required
+          />
+
+          <br /><br />
+
+          <!-- Student Course-->
+          <label for="student-course">Course: </label>
+          <input
+            id="student-course"
+            name="student-course"
+            type="text"
+            placeholder="Mechanical Engineering"
+            required
+          />
+
+          <br /><br />
+
+          <!-- Student Password -->
+          <label for="student-password">Password: </label>
+          <input
+            id="student-password"
+            name="student-password"
+            type="text"
+            required
+          />
+        </section>
+
+        <br /><br />
+
+        <!-- Button -->
+        <button id="register-button">Register</button>
+
+        <!-- Paragraph element that displays all issues related to the form -->
+        <p id="message"></p>
+      </form>
+    </main>
+  </body>
+</html>
