@@ -48,6 +48,7 @@ label {
   border-color: rgb(19, 66, 168);
   border-radius: 5px;
   color: whitesmoke;
+  cursor: pointer;
 }
 
 #register-button:hover {
