@@ -14,9 +14,9 @@ button1.addEventListener("click", function () {
 });
 
 button2.addEventListener("click", function () {
-  message2.textContent = "Welcome to my profile!! Andile Maziya";
+  message2.textContent = "Welcome to my profile!! I'm Andile Maziya";
 });
 
 button3.addEventListener("click", function () {
-  message3.textContent = "Welcome to my profile!! Andile Maziya";
+  message3.textContent = "Welcome to my profile!! I'm Sibusiso Mashaba";
 });
