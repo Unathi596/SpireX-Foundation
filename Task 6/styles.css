@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to right, whitesmoke, red);
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 50px;
+}
+
+.profile-1,
+.profile-2,
+.profile-3 {
+  background-color: whitesmoke;
+  display: block;
+  width: 30%;
+  padding: 35px;
+  border-radius: 10px;
+}
+
+h1 {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h2,
+h3 {
+  text-align: center;
+  color: red;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+  display: block;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  width: 50%;
+  border-radius: 50%;
+  margin: 0 auto;
+}
+
+button {
+  background-color: red;
+  color: white;
+  display: block;
+  margin: 0 auto;
+  border-color: red;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: rgb(70, 10, 10);
+  border-color: rgb(70, 10, 10);
+  transform: scale(1.2);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+#message1,
+#message2,
+#message3 {
+  color: red;
+  text-align: center;
+  font-weight: bold;
+  transform: scale(1.2);
+  font-style: italic;
+}
+
+/* Media Query */
+@media (max-width: 600px) {
+  .profile.card {
+    flex-direction: column;
+  }
+}
