@@ -72,17 +72,3 @@ button:hover {
   transform: scale(1.2);
   font-style: italic;
 }
-
-/* Media Query for smartphones */
-@media (max-width: 600px) {
-  .profile.card {
-    flex-direction: column;
-  }
-}
-
-/* For Tablets */
-@media (min-width: 600px) and (max-width: 1024px) {
-  .profile.card {
-    flex-direction: column;
-  }
-}
