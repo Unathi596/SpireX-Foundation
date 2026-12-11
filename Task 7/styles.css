@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: deeppink;
+}
+
+.container {
+  background-color: whitesmoke;
+  width: 500px;
+  margin: 150px auto 0 auto;
+  padding: 30px 30px 50px 55px;
+  border-radius: 15px;
+  box-shadow: 0px 0px 10px 2px black;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  color: deeppink;
+}
+
+label {
+  font-weight: bold;
+}
+
+#intro {
+  color: grey;
+}
+
+#task {
+  width: 60%;
+  height: 30px;
+  border: 3px solid deeppink;
+  border-radius: 5px;
+}
+
+#task:hover {
+  transform: scale(1.03);
+  transition: transform 0.3s ease;
+  box-shadow: 0px 0px 5px 1px rgb(255, 110, 134);
+}
+
+#task:focus {
+  outline: none;
+}
+
+.task-text {
+  display: inline-block;
+  background-color: lightpink;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.task-checkbox {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  accent-color: deeppink;
+  vertical-align: middle;
+}
+
+.task-text .task-checkbox {
+  margin-bottom: 90px;
+}
+
+button {
+  display: inline-block;
+  background-color: deeppink;
+  color: white;
+  margin-left: 10px;
+  border: 3px solid deeppink;
+  border-radius: 5px;
+  height: 30px;
+  font-weight: bold;
+}
+
+button:hover {
+  cursor: pointer;
+  background-color: rgb(173, 31, 107);
+  border: 3px solid rgb(173, 31, 107);
+  transform: scale(1.03);
+  transition: transform 0.3s ease;
+  box-shadow: 0px 0px 5px 1px rgb(255, 110, 134);
+}
