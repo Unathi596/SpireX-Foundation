@@ -87,6 +87,8 @@ button:hover {
 }
 
 @media (max-width: 480px) {
-  margin-top: 10%;
-  padding: 20px;
+  .container {
+    margin-top: 10%;
+    padding: 20px;
+  }
 }
