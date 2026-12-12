@@ -10,11 +10,13 @@ let body = document.querySelector("body");
 
 // Text that displays the colour name
 let text = document.getElementById("color");
+text.textContent = "Default";
 
 // Red
 red.addEventListener("click", function () {
   body.style.backgroundColor = "red";
   text.textContent = "Red";
+  text.style.color = "white";
   text.style.backgroundColor = "red";
 });
 
@@ -22,6 +24,7 @@ red.addEventListener("click", function () {
 blue.addEventListener("click", function () {
   body.style.backgroundColor = "blue";
   text.textContent = "Blue";
+  text.style.color = "white";
   text.style.backgroundColor = "blue";
 });
 
@@ -29,6 +32,7 @@ blue.addEventListener("click", function () {
 green.addEventListener("click", function () {
   body.style.backgroundColor = "green";
   text.textContent = "Green";
+  text.style.color = "white";
   text.style.backgroundColor = "green";
 });
 
@@ -44,5 +48,6 @@ yellow.addEventListener("click", function () {
 reset.addEventListener("click", function () {
   body.style.backgroundColor = "orange";
   text.style.backgroundColor = "grey";
+  text.style.color = "white";
   text.textContent = "Default";
 });

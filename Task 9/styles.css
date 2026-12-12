@@ -43,35 +43,41 @@ button:hover {
   background-color: red;
   border: 3px solid red;
   border-radius: 5px;
+  box-shadow: 0px 0px 10px 0px red;
 }
 
 #blue {
   background-color: blue;
   border: 3px solid blue;
   border-radius: 5px;
+  box-shadow: 0px 0px 10px 0px blue;
 }
 
 #green {
   background-color: green;
   border: 3px solid green;
   border-radius: 5px;
+  box-shadow: 0px 0px 10px 0px green;
 }
 
 #yellow {
   background-color: rgb(122, 122, 0);
   border: 3px solid rgb(122, 122, 0);
   border-radius: 5px;
+  box-shadow: 0px 0px 10px 0px rgb(122, 122, 0);
 }
 
 #reset {
   background-color: grey;
   border: 3px solid grey;
   border-radius: 5px;
+  box-shadow: 0px 0px 10px 0px grey;
 }
 
 #color {
   background-color: grey;
   color: white;
+  margin-bottom: 7%;
   width: 80%;
   padding: 10% 0;
   border-radius: 5px;
