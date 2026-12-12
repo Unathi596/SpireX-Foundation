@@ -8,11 +8,9 @@ body {
 }
 
 .form {
-  display: flex;
-  flex-direction: column;
-  flex-wrap: wrap;
   background-color: whitesmoke;
   width: 50%;
+  max-width: 600px;
   margin: 200px auto;
   padding: 15px 30px 30px 30px;
   border-radius: 10px;
@@ -68,4 +66,9 @@ button:hover {
 
 input {
   margin-bottom: 20px;
+}
+
+#message {
+  font-weight: bold;
+  text-align: center;
 }
