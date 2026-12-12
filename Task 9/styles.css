@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: orange;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h2 {
+  color: rgb(167, 20, 20);
+}
+.container {
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: space-between;
+  align-items: center;
+  background-color: whitesmoke;
+  width: 80%;
+  max-width: 600px;
+  margin: 200px auto;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px 3px white;
+}
+
+button {
+  display: block;
+  color: white;
+  font-weight: bold;
+  margin-bottom: 20px;
+  width: 15%;
+  padding: 1.5% 0;
+
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+
+#red {
+  background-color: red;
+  border: 3px solid red;
+  border-radius: 5px;
+}
+
+#blue {
+  background-color: blue;
+  border: 3px solid blue;
+  border-radius: 5px;
+}
+
+#green {
+  background-color: green;
+  border: 3px solid green;
+  border-radius: 5px;
+}
+
+#yellow {
+  background-color: rgb(122, 122, 0);
+  border: 3px solid rgb(122, 122, 0);
+  border-radius: 5px;
+}
+
+#reset {
+  background-color: grey;
+  border: 3px solid grey;
+  border-radius: 5px;
+}
+
+#color {
+  background-color: grey;
+  color: white;
+  width: 80%;
+  padding: 10% 0;
+  border-radius: 5px;
+  text-align: center;
+  font-weight: bold;
+}

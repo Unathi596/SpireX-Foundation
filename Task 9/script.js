@@ -1,0 +1,48 @@
+// Get ID's of all button
+const red = document.getElementById("red");
+const blue = document.getElementById("blue");
+const green = document.getElementById("green");
+const yellow = document.getElementById("yellow");
+const reset = document.getElementById("reset");
+
+// Access body element using a CSS Selector
+let body = document.querySelector("body");
+
+// Text that displays the colour name
+let text = document.getElementById("color");
+
+// Red
+red.addEventListener("click", function () {
+  body.style.backgroundColor = "red";
+  text.textContent = "Red";
+  text.style.backgroundColor = "red";
+});
+
+// Blue
+blue.addEventListener("click", function () {
+  body.style.backgroundColor = "blue";
+  text.textContent = "Blue";
+  text.style.backgroundColor = "blue";
+});
+
+// Green
+green.addEventListener("click", function () {
+  body.style.backgroundColor = "green";
+  text.textContent = "Green";
+  text.style.backgroundColor = "green";
+});
+
+// Yellow
+yellow.addEventListener("click", function () {
+  body.style.backgroundColor = "yellow";
+  text.textContent = "Yellow";
+  text.style.color = "black";
+  text.style.backgroundColor = "yellow";
+});
+
+// Reset
+reset.addEventListener("click", function () {
+  body.style.backgroundColor = "orange";
+  text.style.backgroundColor = "grey";
+  text.textContent = "Default";
+});
