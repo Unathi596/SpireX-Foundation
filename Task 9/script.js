@@ -7,6 +7,7 @@ const reset = document.getElementById("reset");
 
 // Access body element using a CSS Selector
 let body = document.querySelector("body");
+const defaultColor = body.style.backgroundColor;
 
 // Text that displays the colour name
 let text = document.getElementById("color");
@@ -46,7 +47,7 @@ yellow.addEventListener("click", function () {
 
 // Reset
 reset.addEventListener("click", function () {
-  body.style.backgroundColor = "orange";
+  body.style.backgroundColor = defaultColor;
   text.style.backgroundColor = "grey";
   text.style.color = "white";
   text.textContent = "Default";
