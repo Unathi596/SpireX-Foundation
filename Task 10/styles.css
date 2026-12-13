@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to right, yellow, brown);
+}
+
+h2 {
+  color: rgb(59, 165, 200);
+}
+
+#number {
+  background-color: grey;
+  width: 84%;
+  margin: 0 auto 28px auto;
+  padding: 10% 0;
+  border-radius: 7px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.container {
+  background-color: whitesmoke;
+  width: 60%;
+  max-width: 600px;
+  margin: 20% auto;
+  padding: 20px 0 40px 0;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px 3px black;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.sub-container {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+button {
+  display: block;
+  color: white;
+  width: 15%;
+  padding: 1.5%;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+button:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+#increment {
+  background-color: blue;
+  border: 3px solid blue;
+}
+
+#increment:hover {
+  box-shadow: 0px 0px 10px 3px blue;
+}
+
+#decrement {
+  background-color: red;
+  border: 3px solid red;
+}
+
+#decrement:hover {
+  box-shadow: 0px 0px 10px 3px red;
+}
+
+#reset {
+  background-color: grey;
+  border: 3px solid grey;
+}
+
+#reset:hover {
+  box-shadow: 0px 0px 10px 3px grey;
+}
+
+#add-five {
+  background-color: green;
+  border: 3px solid green;
+}
+
+#add-five:hover {
+  box-shadow: 0px 0px 10px 3px green;
+}
+
+/* Responsive Design - Smartphones*/
+@media (max-width: 480px) {
+  .container {
+    width: 80%;
+    padding-top: 35px;
+  }
+
+  .sub-container {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: space-evenly;
+    align-items: center;
+  }
+
+  button {
+    width: 25%;
+    margin-bottom: 20px;
+  }
+}
+
+/* Tablets */
+@media (min-width: 481px) and (max-width: 768px) {
+  button {
+    width: 18%;
+  }
+}
