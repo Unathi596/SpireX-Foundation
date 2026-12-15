@@ -81,3 +81,10 @@ button:hover {
   text-align: center;
   font-weight: bold;
 }
+
+/* Responsive Design - Smartphone */
+@media (max-width: 480px) {
+  .container {
+    width: 80%;
+  }
+}

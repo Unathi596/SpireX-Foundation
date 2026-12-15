@@ -61,5 +61,5 @@ button.addEventListener("click", function (event) {
   }
 
   // Reset the form
-  user_input.value = "";
+  let form = document.querySelector(".container").reset();
 });
