@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <form class="container">
+      <h2>Number Guessing Game</h2>
+      <p id="intro">Guess the correct number then you will win!</p>
+      <label for="guess-number">Enter Number: </label>
+      <input
+        id="guess-number"
+        name="guess-number"
+        type="number"
+        placeholder="E.g., 10"
+        required
+      />
+      <button id="submit" type="submit">Attempt</button>
+      <p id="attempts"></p>
+      <p id="range"></p>
+    </form>
+  </body>
+</html>
