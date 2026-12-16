@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: blueviolet;
+}
+
+.container {
+  background-color: whitesmoke;
+  width: 50%;
+  margin: 300px auto 0 auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px 2px black;
+}
+
+.sub-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h2 {
+  margin: 0 auto 20px auto;
+  text-align: center;
+}
+
+label {
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  border: 3px solid blueviolet;
+  border-radius: 5px;
+  height: 30px;
+}
+
+input:hover {
+  border: 3px solid rgb(173, 102, 239);
+  box-shadow: 0px 0px 5px 1px rgb(173, 102, 239);
+  transform: scale(1.02);
+  transition: transform 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border: 3px solid rgb(173, 102, 239);
+  box-shadow: 0px 0px 5px 1px rgb(173, 102, 239);
+}
+
+button {
+  display: block;
+  margin: 20px auto 0 auto;
+  background-color: rgb(173, 102, 239);
+  border-radius: 5px;
+  border-color: rgb(173, 102, 239);
+  color: whitesmoke;
+  font-weight: bold;
+  height: 30px;
+}
+
+button:hover {
+  cursor: pointer;
+  background-color: rgb(100, 34, 162);
+  border: 3px solid rgb(100, 34, 162);
+  box-shadow: 0px 0px 5px 1px rgb(173, 102, 239);
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+#message {
+  color: rgb(173, 102, 239);
+  text-align: center;
+  font-weight: bold;
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: 80%;
+  }
+
+  button {
+    width: 40%;
+    height: 35px;
+  }
+}
