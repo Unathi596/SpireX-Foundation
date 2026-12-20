@@ -14,12 +14,24 @@ const btnRock = document.getElementById("rock");
 const btnPaper = document.getElementById("paper");
 const btnScissors = document.getElementById("scissors");
 
-// Get ID of the win/lose condition
-let text_choice = document.getElementById("choice");
+// Get ID of the choices and result
+let text_result = document.getElementById("result");
+let text_choices = document.getElementById("choices");
 
 // Function that generates a random number
 function GetRandom(min, max) {
   return Math.floor(Math.random() * (max - min + 1) + min);
+}
+
+function DisplayChoices(computerChoice, playerChoice, result) {
+  text_choices.innerHTML =
+    "Computer Choice: " +
+    computerChoice +
+    "<br>" +
+    "Player Choice: " +
+    playerChoice +
+    "<br>";
+  text_result.innerHTML = result;
 }
 
 // Button elements
@@ -32,7 +44,7 @@ btnRock.addEventListener("click", function () {
     // Rock
     case 1:
       {
-        text_choice.textContent = "DRAW";
+        DisplayChoices("Rock", "Rock", "DRAW");
         text_user_score.textContent = player_score;
         text_computer_score.textContent = computer_score;
       }
@@ -42,7 +54,7 @@ btnRock.addEventListener("click", function () {
     // Paper
     case 2:
       {
-        text_choice.textContent = "YOU LOST";
+        DisplayChoices("Paper", "Rock", "YOU LOST");
         computer_score++;
         text_user_score.textContent = player_score;
         text_computer_score.textContent = computer_score;
@@ -52,7 +64,7 @@ btnRock.addEventListener("click", function () {
 
     // Scissors
     case 3: {
-      text_choice.textContent = "YOU WIN";
+      DisplayChoices("Scissors", "Rock", "YOU WIN");
       player_score++;
       text_user_score.textContent = player_score;
       text_computer_score.textContent = computer_score;
@@ -70,7 +82,7 @@ btnPaper.addEventListener("click", function () {
     // Rock
     case 1:
       {
-        text_choice.textContent = "YOU WIN";
+        DisplayChoices("Rock", "Paper", "YOU WIN");
         player_score++;
         text_user_score.textContent = player_score;
         text_computer_score.textContent = computer_score;
@@ -81,7 +93,7 @@ btnPaper.addEventListener("click", function () {
     // Paper
     case 2:
       {
-        text_choice.textContent = "DRAW";
+        DisplayChoices("Paper", "Paper", "DRAW");
         text_user_score.textContent = player_score;
         text_computer_score.textContent = computer_score;
       }
@@ -90,7 +102,7 @@ btnPaper.addEventListener("click", function () {
 
     // Scissors
     case 3: {
-      text_choice.textContent = "YOU LOST";
+      DisplayChoices("Scissors", "Paper", "YOU LOST");
       computer_score++;
       text_user_score.textContent = player_score;
       text_computer_score.textContent = computer_score;
@@ -108,7 +120,7 @@ btnScissors.addEventListener("click", function () {
     // Rock
     case 1:
       {
-        text_choice.textContent = "YOU LOST";
+        DisplayChoices("Rock", "Scissors", "YOU LOST");
         computer_score++;
         text_user_score.textContent = player_score;
         text_computer_score.textContent = computer_score;
@@ -119,7 +131,7 @@ btnScissors.addEventListener("click", function () {
     // Paper
     case 2:
       {
-        text_choice.textContent = "YOU WIN";
+        DisplayChoices("Paper", "Scissors", "YOU WIN");
         player_score++;
         text_user_score.textContent = player_score;
         text_computer_score.textContent = computer_score;
@@ -129,7 +141,7 @@ btnScissors.addEventListener("click", function () {
 
     // Scissors
     case 3: {
-      text_choice.textContent = "DRAW";
+      DisplayChoices("Scissors", "Scissors", "DRAW");
       text_user_score.textContent = player_score;
       text_computer_score.textContent = computer_score;
     }

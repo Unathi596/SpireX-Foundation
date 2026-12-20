@@ -59,6 +59,7 @@ h3 + p {
   font-size: 50px;
   font-weight: bold;
 }
+
 .options {
   display: flex;
   justify-content: space-evenly;
@@ -85,9 +86,62 @@ button:hover {
   transition: transform 0.3s ease;
 }
 
-#choice {
+#result {
   margin: 25px auto 0 auto;
   text-align: center;
   font-size: 75px;
   font-weight: bold;
+}
+
+#choices {
+  margin: 25px auto 0 auto;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Responsive Design - Smartphones */
+@media (max-width: 480px) {
+  .container {
+    width: 90%;
+    padding-bottom: 30px;
+  }
+
+  .user-container {
+    width: 40%;
+  }
+
+  .computer-container {
+    width: 40%;
+  }
+
+  .options {
+    display: flex;
+    flex-direction: column;
+  }
+
+  button {
+    width: 32%;
+    margin-bottom: 50px;
+  }
+
+  #choices {
+    font-size: 20px;
+    margin-top: -20px;
+  }
+}
+
+/* Responsive design - Tablets */
+@media (min-width: 481px) And (max-width: 1032px) {
+  .user-container {
+    width: 35%;
+  }
+
+  .computer-container {
+    width: 35%;
+  }
+
+  button {
+    width: 30%;
+  }
 }
