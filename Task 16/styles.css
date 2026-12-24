@@ -60,3 +60,16 @@ button:hover {
 #btn-equal {
   grid-column: 1 / -1;
 }
+
+/* Responsiveness */
+@media (max-width: 480px) {
+  .calculator-container {
+    width: 90%;
+  }
+}
+
+@media (min-width: 481px) And (max-width: 780px) {
+  .calculator-container {
+    width: 60%;
+  }
+}
