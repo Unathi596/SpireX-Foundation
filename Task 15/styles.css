@@ -150,7 +150,7 @@ img {
 }
 
 /* Tablets */
-@media (min-width: 481px) And (max-width: 926px) {
+@media (min-width: 481px) And (max-width: 1032px) {
   ul {
     position: absolute;
     left: 60%;
