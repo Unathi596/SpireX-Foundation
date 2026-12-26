@@ -11,16 +11,26 @@ errorMessage.id = "message";
 // Attach to website
 document.querySelector(".container").appendChild(errorMessage);
 
+function updateWordCount() {
+  const text = textarea.value.trim();
+  wordText.textContent =
+    "Word Count: " + (text ? text.split(/\s+/).length : 0);
+}
+
+charText.textContent = "Characters: 0 / 100";
+updateWordCount();
+
 textarea.addEventListener("input", function () {
   if (textarea.value.length <= 100) {
     charText.textContent = "Characters: " + textarea.value.length + " / 100";
-    wordText.textContent =
-      "Word Count: " + textarea.value.trim().split(/\s+/).length;
+    updateWordCount();
   }
 
   if (textarea.value.length === 100) {
     errorMessage.textContent =
-      "Please do not exceed hundered characters we have heard enough!";
+      "Please do not exceed 100 characters.";
+  } else {
+    errorMessage.textContent = "";
   }
 });
 
@@ -30,6 +40,6 @@ const btnClear = document.getElementById("clear");
 btnClear.addEventListener("click", function () {
   textarea.value = "";
   charText.textContent = "Characters: " + textarea.value.length + " / 100";
-  wordText.textContent =
-    "Word Count: " + textarea.value.trim().split(/\s+/).length;
+  updateWordCount();
+  errorMessage.textContent = "";
 });
