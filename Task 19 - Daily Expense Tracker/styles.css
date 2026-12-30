@@ -102,3 +102,7 @@ li {
   white-space: pre-line;
   vertical-align: middle;
 }
+
+.balances {
+  display: inline-block;
+}

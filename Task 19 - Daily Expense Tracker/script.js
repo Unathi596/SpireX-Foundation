@@ -1,64 +1,101 @@
-// Get ID of every input
-const monthly_budget = document.getElementById("monthly-budget");
-const expense_name = document.getElementById("expense-name");
-const expense_amount = document.getElementById("expense-amount");
+const monthlyBudget = document.getElementById("monthly-budget");
+const expenseName = document.getElementById("expense-name");
+const expenseAmount = document.getElementById("expense-amount");
 const categories = document.getElementById("categories");
-
-// Button Id
+const expenseList = document.querySelector(".expense-list");
+const totalExpensesDisplay = document.getElementById("total-expenses");
+const remainingBalanceDisplay = document.getElementById("remaining-balance");
 const btnAddExpense = document.getElementById("add-expense");
 const btnDeleteExpense = document.getElementById("delete-expense");
 
-// Error message
-let message = document.createElement("p");
-message.id = "error-message";
+const expenses = [];
 
-// Add Expense
+const message = document.createElement("p");
+message.id = "error-message";
+document.querySelector(".container").appendChild(message);
+
+function formatCurrency(amount) {
+  return `R${amount.toFixed(2)}`;
+}
+
+function updateBalances() {
+  const budget = Number(monthlyBudget.value);
+  const totalExpenses = expenses.reduce(
+    (total, expense) => total + expense.amount,
+    0,
+  );
+  const remainingBalance =
+    monthlyBudget.value !== "" && Number.isFinite(budget)
+      ? budget - totalExpenses
+      : 0;
+
+  totalExpensesDisplay.textContent =
+    "Total Expenses: " + formatCurrency(totalExpenses);
+  remainingBalanceDisplay.textContent =
+    "Balance remaining: " + formatCurrency(remainingBalance);
+}
+
 btnAddExpense.addEventListener("click", function (event) {
-  // Stop form from reloading
   event.preventDefault();
 
-  // Attachment to the website
-  document.querySelector(".container").appendChild(message);
+  const budget = Number(monthlyBudget.value);
+  const amount = Number(expenseAmount.value);
 
-  // Check if every field is entered
   if (
-    monthly_budget.value === "" ||
-    expense_name.value === "" ||
-    expense_amount.value === ""
+    monthlyBudget.value === "" ||
+    expenseName.value.trim() === "" ||
+    expenseAmount.value === ""
   ) {
     message.textContent =
       "Please enter all fields required before you can continue";
     return;
   }
 
-  // Clear message
+  if (
+    !Number.isFinite(budget) ||
+    budget < 0 ||
+    !Number.isFinite(amount) ||
+    amount <= 0
+  ) {
+    message.textContent = "Please enter a valid budget and expense amount";
+    return;
+  }
+
   message.textContent = "";
-  // Access unordered list
-  const expense_list = document.querySelector(".expense-list");
 
-  // Create list item that displays all list items
-  let list_item = document.createElement("li");
+  expenses.push({
+    name: expenseName.value.trim(),
+    amount,
+    category: categories.value,
+  });
 
-  list_item.textContent =
+  const listItem = document.createElement("li");
+  listItem.textContent =
     "Expense Name: " +
-    expense_name.value +
+    expenseName.value.trim() +
     "\n" +
     "Expense Amount: " +
-    "R" +
-    expense_amount.value +
+    formatCurrency(amount) +
     "\n" +
     "Category: " +
     categories.value;
 
-  // Append to unordered list
-  expense_list.appendChild(list_item);
+  expenseList.appendChild(listItem);
+  updateBalances();
+
+  expenseName.value = "";
+  expenseAmount.value = "";
 });
 
 btnDeleteExpense.addEventListener("click", function (event) {
   event.preventDefault();
 
-  const expense_list = document.querySelector(".expense-list");
-  if (expense_list.lastElementChild) {
-    expense_list.lastElementChild.remove();
+  if (expenseList.lastElementChild) {
+    expenseList.lastElementChild.remove();
+    expenses.pop();
+    message.textContent = "";
+    updateBalances();
   }
 });
+
+monthlyBudget.addEventListener("input", updateBalances);
